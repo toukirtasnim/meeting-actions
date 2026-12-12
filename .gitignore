@@ -14,3 +14,7 @@ venv/
 *.swp
 *.swo
 *~
+
+# Local only
+TOPICS.txt
+QA/

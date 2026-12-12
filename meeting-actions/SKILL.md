@@ -70,3 +70,25 @@ Every decision and every action must carry a short source quote copied verbatim 
 ## One-owner-per-action rule
 
 Each action has exactly one owner. One action, one person, one name. If the notes say "Sara and Rahim will do it", that is two actions — one owned by Sara, one owned by Rahim — or a single action with `[owner not stated]` if the split is unclear. Never put two names in the Owner column.
+
+## Paste-ready rows for the Excel tracker (only when asked)
+
+The default output is exactly the four sections above. Only when the user
+asks for Excel, a tracker, or paste-ready rows, add a fifth section after the
+email draft: a tab-separated code block with one row per action and exactly
+these columns, in this order, with no header row:
+
+Action, Owner, Due date, Priority, Status, Source quote
+
+Rules for the paste-ready rows:
+
+- They paste straight into `meeting-actions-template.xlsx`, Action Log sheet,
+  starting at column B (Action). Do not add an ID column; the sheet has one.
+- Owner: the one named owner, or exactly `[owner not stated]`.
+- Due date: `yyyy-mm-dd` only when the notes state a real date you can pin to
+  a year from the notes themselves; otherwise leave the cell empty. Never
+  convert a vague phrase into a date.
+- Priority: leave empty unless the notes state a priority. Status: `Not started`
+  unless the notes state otherwise. Never invent either.
+- Source quote: the same verbatim quote as in the action table, without the
+  surrounding quotation marks, so it pastes as plain text.

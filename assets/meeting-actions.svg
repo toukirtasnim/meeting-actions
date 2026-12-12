@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-label="Meeting actions template: Messy notes in — owned actions, tracked in Excel, out.">
+<rect width="960" height="420" rx="18" fill="#F7F5F0"/>
+<text x="48" y="64" font-family="Verdana, sans-serif" font-size="30" font-weight="bold" fill="#2E3A45">Meeting actions template</text>
+<text x="48" y="98" font-family="Verdana, sans-serif" font-size="17" fill="#5C6B7A">Messy notes in — owned actions, tracked in Excel, out.</text>
+<g font-family="Verdana, sans-serif" font-size="16">
+<rect x="48" y="140" width="200" height="150" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+<text x="68" y="182" font-weight="bold" fill="#2E3A45">Decisions</text>
+<text x="68" y="216" fill="#5C6B7A">With source quotes</text>
+<text x="68" y="248" fill="#0F766E">Nothing invented</text>
+<rect x="272" y="140" width="200" height="150" rx="12" fill="#FFFFFF" stroke="#D9A441" stroke-width="3"/>
+<text x="292" y="182" font-weight="bold" fill="#2E3A45">Action log</text>
+<text x="292" y="216" fill="#5C6B7A">One owner each</text>
+<text x="292" y="248" fill="#D9A441">⚠ No owner flags</text>
+<rect x="496" y="140" width="200" height="150" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="3"/>
+<text x="516" y="182" font-weight="bold" fill="#2E3A45">Excel dashboard</text>
+<text x="516" y="216" fill="#5C6B7A">Overdue + blocked</text>
+<text x="516" y="248" fill="#B45309">Live formulas</text>
+<rect x="720" y="140" width="200" height="150" rx="12" fill="#FFFFFF" stroke="#7A9BB5" stroke-width="3"/>
+<text x="740" y="182" font-weight="bold" fill="#2E3A45">Follow-up email</text>
+<text x="740" y="216" fill="#5C6B7A">Under 150 words</text>
+<text x="740" y="248" fill="#7A9BB5">Copy, check, send</text>
+<text x="48" y="350" font-family="Verdana, sans-serif" font-size="16" fill="#5C6B7A">Fictional example: 4 actions · 1 unowned · 3 without a date — flagged, not guessed.</text>
+</g></svg>
